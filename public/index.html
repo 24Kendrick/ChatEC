@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat personal</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.8.1/socket.io.js"></script>
+</head>
+<body>
+    <div id="panelBienvenida">
+        <h2>Bienvenido a esta practica</h2>
+        <input id="persona" type="text" placeholder="Ingrese tu nombre">
+        <button id="ingresar" onclick="ingresarAlChat()">Ingresar</button>
+    </div>
+
+    <div id="app-chat" style="display:none;">
+        <h2>practica de evaluacion</h2>
+        <div id="ventana-mensajes">
+            <div id="output"></div>
+            <div id="escribiendo-mensaje"></div>
+        </div>
+
+        <input id="usuario" type="text" placeholder="Tu nombre">
+        <input id="mensaje" type="text" placeholder="Ingresa el mensaje">
+        <button id="enviar">Enviar</button>
+    </div>
+    
+    <script src="./chat.js"></script>
+</body>
+</html>
